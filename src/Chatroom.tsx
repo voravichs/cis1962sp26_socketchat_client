@@ -11,7 +11,7 @@ interface RoomUser {
   username: string;
 }
 
-const socket: Socket = io("http://localhost:3000");
+const socket: Socket = io("https://cis1962sp26-socketchat-server.onrender.com");
 
 const ChatRoom: React.FC = () => {
   const [username, setUsername] = useState<string>("");
